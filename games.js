@@ -15,5 +15,16 @@ window.GAMES = [
     download: "downloads/BantaySort-v1.0.apk", // leave "" if there is no file yet
     downloadLabel: "Download APK · 5.3 MB",
     play: "play/index.html"                // leave "" if it cannot be played in a browser
+  },
+  {
+    name: "Ludo Yaari",
+    kind: "Board game · Android",
+    icon: "img/ludo-icon-192.png",
+    shots: ["img/ludo-shot-match.jpg", "img/ludo-shot-team.jpg", "img/ludo-shot-win.jpg"],
+    text: "Classic Ludo against the computer or with 2 to 4 friends on one phone. Classic, Quick and Team 2 v 2 modes. Works offline. No online play.",
+    page: "ludo-yaari.html",
+    download: "downloads/LudoYaari-v1.3.apk",
+    downloadLabel: "Download APK · 5.4 MB",
+    play: ""
   }
 ];
